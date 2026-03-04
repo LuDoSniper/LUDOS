@@ -1,0 +1,26 @@
+di = (ligne * 80 + colonne) * 2
+
+ecran = 80c * 25l où c = colonne et l = ligne
+
+COULEURS :
+0	noir
+1	bleu
+2	vert
+3	cyan
+4	rouge
+5	magenta
+6	marron
+7	gris clair
+8	gris foncé
+9	bleu clair
+A	vert clair
+B	cyan clair
+C	rouge clair
+D	magenta clair
+E	jaune
+F	blanc
+
+couleur = BG FG donc 0F veux dire texte blanc sur fond noir
+
+retour a la ligne : DI = ((DI/160)+1)*160
+retour au debut de la ligne courante : DI = DI-(DI%160)
